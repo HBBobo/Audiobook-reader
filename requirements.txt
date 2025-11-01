@@ -1,0 +1,11 @@
+# Core TTS and AI packages
+TTS>=0.22.0
+torch>=2.0.0
+torchaudio>=2.0.0
+
+# Audio processing
+soundfile>=0.12.1
+numpy>=1.24.0
+
+# Utilities
+tqdm>=4.65.0

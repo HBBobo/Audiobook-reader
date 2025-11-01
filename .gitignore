@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Virtual Environment
+env/
+venv/
+
+# IDEs
+.vscode/
+.idea/
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.pyproj
+*.sln
+
+# Generated audio files
+output/*.wav
+output/*.mp3
+*.wav
+*.mp3
+!data/**/*.wav  # Keep reference audio in data/
+
+# Model cache
+.cache/
+*.ckpt
+*.pth
+
+# Temporary files
+*.tmp
+*.log
+*.pkf
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Documentation builds
+docs/_build/

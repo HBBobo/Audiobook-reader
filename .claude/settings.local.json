@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python:*)",
+      "Bash(envScriptspython.exe tts_main_simple_fix.py)",
+      "Bash(\"env\\Scripts\\python.exe\" tts_main_simple_fix.py)",
+      "Bash(\"D:\\Programozas\\AI\\AI-API\\TTS\\tts\\env\\Scripts\\python.exe\":*)",
+      "Bash(\"D:\\Programozas\\AI\\AI-API\\TTS\\tts\\env\\Scripts\\python.exe\" -c \"from TTS.api import TTS; import torch; original_load = torch.load; torch.load = lambda *a, **k: original_load(*a, **({**k, ''weights_only'': False} if ''weights_only'' not in k else k)); tts = TTS(''tts_models/multilingual/multi-dataset/xtts_v2''); print(f''Sample Rate: {tts.synthesizer.output_sample_rate} Hz''); print(f''Default format: 32-bit float (numpy), typically saved as 16-bit PCM WAV'')\")",
+      "Bash(dir:*)",
+      "Bash(\"env\\Scripts\\python.exe\":*)",
+      "Bash(\"env\\Scripts\\python.exe\" examplesexample_macsai.py)",
+      "Bash(\"env\\Scripts\\python.exe\" \"examples\\example_macsai.py\")",
+      "Bash(git init:*)",
+      "Bash(git add:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
